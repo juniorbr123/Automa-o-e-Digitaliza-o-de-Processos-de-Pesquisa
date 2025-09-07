@@ -15,7 +15,7 @@ O objetivo deste projeto foi digitalizar e otimizar um processo operacional que 
 * **Automação de Pesquisas:** Mais de 50% das pesquisas passaram a ser realizadas de forma automática, liberando os operadores para tarefas mais complexas.
 * **Filas de Trabalho Digitais:** A distribuição dos pedidos se tornou digital, melhorando a gestão da demanda e o rastreamento das tarefas.
 * **Integração Sistêmica:** Conexão com sistemas de outras áreas para uma troca de dados fluida e sem intervenção humana.
-* **[Tecnologias Utilizadas]:** (Python, SQL)
+* **[Tecnologias Utilizadas]:** C#, SQL
 
 ## Resultados & Impacto
 
